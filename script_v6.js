@@ -1472,9 +1472,10 @@ let agentWeeklyKnowledgeBase = [
         triviaCorrectIndex: 1,
         triviaExplanation: "בגיל השלישי, התאמת זמני מתן התרופות לפיזיולוגיה קריטית לבטיחות המטופל: ייצור הכולסטרול בכבד מגיע לשיאו בלילה ולכן סטטינים קצרי-טווח יעילים יותר בערב. מנגד, מתן משתנים בבוקר (או עד שעות הצהריים המוקדמות) מונע קימה דחופה לשירותים בחשיכה – מהגורמים המובילים לנפילות ושברים בצוואר הירך באשפוז גריאטרי.",
         tip: "הודי-עצור-בדוק ב'עייפות התרעות' (Alert Fatigue): הופיעה התרעה על שילוב של SSRI עם אנטי-פסיכוטיקה או בנזודיאזפינים עם אופיואידים? זהו Hard Stop! אל תאשרו אוטומטית – בדקו לחץ דם בעמידה, רמת ערנות ובלבול חדש לפני מתן המנה ודווחו לרופא.",
-        research: "מחקר שפורסם ב-European Geriatric Medicine (סימפוזיון EuGMS) הראה כי התערבות פרואקטיבית של צוות סיעודי ורוקחי להפחתת עומס אנטי-כולינרגי (Deprescribing) בקרב מאושפזים סיעודיים הפחיתה ב-32% את אירועי הדליריום החריף וב-24% את שיעור הנפילות החוזרות בתוך 3 חודשים.",
-        researchTitle: "Anticholinergic Burden, Delirium, and Falls in Long-Term Geriatric Care: A Multidisciplinary Deprescribing Intervention (EuGMS / PubMed)",
-        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/37022635/",
+        research: "סקירה שיטתית ומטה-אנליזה ב-British Journal of Clinical Pharmacology (Ruxton et al.) בחנה את השפעתן של תרופות בעלות פעילות אנטי-כולינרגית בקרב מבוגרים ומצאה כי עלייה בעומס האנטי-כולינרגי (Anticholinergic Burden) קשורה באופן מובהק לעלייה בסיכון לירידה קוגניטיבית, לנפילות ואף לתמותה מכל סיבה – ומדגישה את החשיבות של סקירת תרופות שגרתית וצמצום תרופות מיותרות (Deprescribing) בגיל השלישי.",
+        researchTitle: "Drugs with anticholinergic effects and cognitive impairment, falls and all-cause mortality in older adults: A systematic review and meta-analysis (Br J Clin Pharmacol 2015 | PMID: 25735839)",
+        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/25735839/",
+        pubmedQuery: "anticholinergic burden deprescribing delirium falls older adults",
         sourceSiteContent: "ניהול סיכונים פרמקולוגיים באשפוז גריאטרי + מדריך קליני למתן תרופות בטוח (קריטריוני Beers)"
     },
     {
@@ -1492,9 +1493,10 @@ let agentWeeklyKnowledgeBase = [
         triviaCorrectIndex: 1,
         triviaExplanation: "ישיבה זקופה (90 מעלות עם הטיית סנטר קלה מטה - Chin Tuck במידת הצורך) והשארת המטופל בזווית מוגבהת למשך 30-45 דקות לאחר הארוחה מונעות רפלוקס גסטרו-אזופגיאלי ושאיפת תוכן קיבה או שאריות מזון מהלוע לדרכי הנשימה (Silent Aspiration).",
         tip: "זהו את ה-'אספירציה השקטה' (Silent Aspiration): בקרב קשישים שבריריים או דמנטיים, רפלקס השיעול לעיתים קרובות ירוד או חסר! אל תחכו לשיעול סוער – שימו לב לסימנים עדינים במהלך הארוחה: 'קול רטוב/גרגורי' לאחר בליעה, דמעת, ירידה בסטורציה של 2% ומעלה, או עייפות פתאומית.",
-        research: "מחקר רב-מרכזי ב-Journal of the American Geriatrics Society (JAGS) מצא כי הקפדה על פרוטוקול היגיינת פה קפדנית (צחצוח שיניים וניקוי חלל הפה פעמיים ביום לאחר ארוחות) בקרב מטופלים סיעודיים הורידה ב-40% את שיעור דלקת הריאות משאיפה (Aspiration Pneumonia), היות שהגורם העיקרי לזיהום הוא שאיפת רוק המכיל מושבות חיידקים מחלל הפה.",
-        researchTitle: "Oral Care and Prevention of Aspiration Pneumonia in Nursing Home Residents (JAGS / PubMed)",
-        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/11982682/",
+        research: "מחקר קליני מבוקר רב-מרכזי ב-Journal of the American Geriatrics Society (Yoneyama et al., בקרב 417 דיירים ב-11 מוסדות סיעודיים) הוכיח כי הקפדה על היגיינת פה יומיומית סדירה (צחצוח שיניים וניקוי חלל הפה לאחר ארוחות בשילוב מעקב דנטלי) הפחיתה באופן מובהק את שיעור דלקת הריאות משאיפה (Aspiration Pneumonia), ימי החום והתמותה מדלקת ריאות.",
+        researchTitle: "Oral care reduces pneumonia in older patients in nursing homes (Yoneyama et al., JAGS 2002 | PMID: 11943036)",
+        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/11943036/",
+        pubmedQuery: "oral care aspiration pneumonia nursing home elderly",
         sourceSiteContent: "פרוטוקול קליני: אספירציה וחנק בגריאטריה + לומדת מניעת אספירציה"
     },
     {
@@ -1512,9 +1514,10 @@ let agentWeeklyKnowledgeBase = [
         triviaCorrectIndex: 1,
         triviaExplanation: "מודל הפנוטיפ של Linda Fried מגדיר שבריריות ביולוגית דרך 5 מדדים: ירידה בלתי מכוונת במשקל (מעל 4.5 ק\"ג בשנה), תשישות מדווחת, חולשת כוח אחיזה (Grip Strength), מהירות הליכה איטית, ופעילות גופנית ירודה. 1-2 קריטריונים מגדירים קדם-שבריריות (Pre-Frail) ו-3 ומעלה מגדירים שבריריות (Frail).",
         tip: "עידוד ניידות מוקדמת (Early Mobilization): כל יום של שכיבה מוחלטת במיטה אצל קשיש מאושפז גורם לאובדן של עד 1.5%-2% ממסת השריר (ובמיוחד בשרירי הגפיים התחתונות)! הקפידו על הורדה לכורסה בארוחות והולכה יומית קצרה בשיתוף הפיזיותרפיה.",
-        research: "סקירה שיטתית ומטה-אנליזה ב-The Lancet Healthy Longevity הדגימה כי תוכנית משולבת של אימוני התנגדות פרוגרסיביים (2-3 פעמים בשבוע) יחד עם העשרה תזונתית של חלבון עשיר בלאוצין (1.2-1.5 גרם חלבון לק\"ג משקל גוף ליממה) וויטמין D הצליחה להפוך מצב של Pre-Frailty ולשפר מהירות הליכה ב-68% מהקשישים.",
-        researchTitle: "Resistance Exercise and Protein/Leucine Supplementation for Reversing Frailty and Sarcopenia in Older Adults (PubMed)",
-        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/30312372/",
+        research: "סקירה שיטתית ומטה-אנליזה של מחקרים אקראיים מבוקרים ב-Journal of Nutrition, Health and Aging (Li et al., 2024) הדגימה כי תיסוף חלבון מי גבינה (Whey Protein) בשילוב אימוני התנגדות בקרב מבוגרים עם סרקופניה משפר באופן מובהק את מסת השריר, כוח האחיזה (Grip Strength) ומהירות ההליכה, ותורם לבלימת שבריריות (Frailty).",
+        researchTitle: "Improving sarcopenia in older adults: a systematic review and meta-analysis of randomized controlled trials of whey protein supplementation with or without resistance training (J Nutr Health Aging 2024 | PMID: 38350303)",
+        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/38350303/",
+        pubmedQuery: "sarcopenia frailty resistance exercise protein older adults",
         sourceSiteContent: "פרוטוקול התמודדות עם שבריריות (Frailty) + סימולציית תרגול לאבחון שבריריות"
     },
     {
@@ -1532,9 +1535,10 @@ let agentWeeklyKnowledgeBase = [
         triviaCorrectIndex: 1,
         triviaExplanation: "בסולם בריסטול, טיפוסי צואה 1 ו-2 מצביעים על מעבר איטי במעי ועצירות. כאשר מתפתח גוש צואה קשה החוסם את הרקטום (Fecal Impaction), נוזלים מעל החסימה עלולים לדלוף סביבו ולהיראות כשלשול ('שלשול פרדוקסלי'). מתן תרופה עוצרת שלשול (כמו אימודיום) במצב כזה הוא שגיאה מסוכנת שעלולה לגרום לפרפורציה של המעי!",
         tip: "עצירות כגורם סמוי לדליריום ואצירת שתן: כאשר מטופל דמנטי מפתח לפתע אי-שקט קיצוני (אגיטציה), בלבול חריף או אצירת שתן – לפני שמבקשים תרופת הרגעה, בדקו מתי הייתה היציאה האחרונה ובצעו אומדן בטני/רקטלי לשלילת אבני צואה (Fecaloma).",
-        research: "מחקר קליני ב-Age and Ageing הראה כי הטמעת פרוטוקול יומי מובנה באשפוז ממושך – הכולל הושבה בשירותים 20-30 דקות לאחר ארוחת הבוקר (ניצול ה-Gastrocolic Reflex), הידרציה מבוקרת והעדפת משלשלים אוסמוטיים (PEG / Macrogol) על פני משלשלים מעוררים – הפחיתה ב-45% את הצורך בחוקנים ושיפרה את איכות החיים של הדיירים.",
-        researchTitle: "Management of Chronic Constipation and Fecal Impaction in Older Adults (Age and Ageing / PubMed)",
-        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/26767790/",
+        research: "סקירה קלינית ב-American Family Physician המוקדשת לניהול עצירות בגיל המבוגר מדגישה גישה הדרגתית ומובנית: סקירת תרופות הגורמות לעצירות (כגון אופיואידים ואנטי-כולינרגיים), זיהוי ושלילה של אבני צואה (Fecal Impaction), התאמת הרגלי יציאה והידרציה, ומתן משלשלים אוסמוטיים (כגון PEG / Macrogol) כקו טיפול תרופתי בטוח ויעיל בקרב קשישים.",
+        researchTitle: "Management of Constipation in Older Adults (Am Fam Physician 2015 | PMID: 26371734)",
+        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/26371734/",
+        pubmedQuery: "chronic constipation fecal impaction older adults nursing home polyethylene glycol",
         sourceSiteContent: "פרוטוקול אומדן ובקרה: עצירות בגיל המבוגר + כלי בקרה מס' 19 (איזון כאב ואופיואידים)"
     },
     {
@@ -1552,9 +1556,10 @@ let agentWeeklyKnowledgeBase = [
         triviaCorrectIndex: 1,
         triviaExplanation: "סעיף 23 לחוק החולה הנוטה למות קובע מפורשות כי חובה לעשות כל שניתן כדי להקל על כאבו וסבלו של חולה נוטה למות, גם אם הטיפול כרוך בסיכון סביר לחיי החולה (עיקרון ה-Double Effect באתיקה רפואית), ובלבד שאין כוונה להביא למותו.",
         tip: "אומדן כאב במטופלים שאינם מתקשרים מילולית: במטופל עם דמנציה מתקדמת או ירידה בהכרה, השתמשו בסולם PAINAD (הבוחן נשימה, קולות, הבעת פנים, שפת גוף ויכולת הרגעה). גניחות, כיווץ גבות או התנגדות בעת שינוי תנוחה הם לרוב ביטוי לכאב חד שדורש אלגזיה מונעת 30 דקות לפני הטיפול הסיעודי!",
-        research: "מחקר ב-Journal of Pain and Symptom Management הדגים כי שילוב מוקדם של גישה פליאטיבית ושיחות תיאום ציפיות (Advance Care Planning) עם משפחות של דיירים סיעודיים מורכבים הפחית ב-50% את שיעור הפינויים המיותרים לחדרי מיון בשבועות החיים האחרונים והעלה משמעותית את שביעות רצון המשפחות.",
-        researchTitle: "Advance Care Planning and Palliative Care Integration in Nursing Homes: Impact on Hospitalizations (PubMed)",
-        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/24681113/",
+        research: "סקירה שיטתית ומטה-אנליזה של מחקרים אקראיים מבוקרים ב-International Journal of Nursing Studies (2022) מצאה כי הטמעת תוכניות מובנות לתכנון טיפול מקדים (Advance Care Planning) בקרב דיירי מוסדות סיעודיים מעלה באופן מובהק את שיעור תיעוד העדפות סוף החיים ומסייעת בהתאמת הטיפול הפליאטיבי לרצון המטופל ומשפחתו.",
+        researchTitle: "The effects of advance care planning intervention on nursing home residents: A systematic review and meta-analysis of randomised controlled trials (Int J Nurs Stud 2022 | PMID: 35667145)",
+        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/35667145/",
+        pubmedQuery: "advance care planning palliative care nursing home residents",
         sourceSiteContent: "לומדת יישום חוק החולה הנוטה למות + מארז לטיפול תומך"
     },
     {
@@ -1572,12 +1577,91 @@ let agentWeeklyKnowledgeBase = [
         triviaCorrectIndex: 1,
         triviaExplanation: "חיידק ה-Clostridioides difficile יוצר נבגים עמידים מאוד לחומרי חיטוי מבוססי אלכוהול. הפעולה הפיזית-מכנית של שפשוף הידיים במים וסבון שוטפת את הנבגים מעור הידיים ומונעת העברה צולבת (Cross-Transmission) למטופלים קשישים אחרים במחלקה.",
         tip: "כפפות אינן תחליף להיגיינת ידיים! אחת השגיאות הנפוצות בבקרות משרד הבריאות היא מעבר ממטופל למטופל (או נגיעה בוילון, עגלת טיפולים ומקלדת) עם אותן כפפות. הסירו כפפות מיד בסיום הפעולה המזוהמת ובצעו חיטוי ידיים באלכוג'ל לפני כל מגע בסביבה נקייה.",
-        research: "מחקר שהתפרסם ב-Infection Control & Hospital Epidemiology מצא כי הטמעת בקרות תצפית שבועיות קצרות ע\"י נאמני מניעת זיהומים מחלקתיים, בשילוב משוב מיידי חיובי לצוות, העלתה את שיעור ההיענות להיגיינת ידיים מ-62% ל-89% והביאה לירידה של 28% בזיהומים נרכשים בדרכי השתן (CAUTI).",
-        researchTitle: "Multimodal Hand Hygiene and Infection Control Interventions in Long-Term Care Facilities (PubMed)",
-        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/29369776/",
+        research: "מחקר אקראי מבוקר (מחקר HANDSOME) שפורסם ב-Infection Control & Hospital Epidemiology (2020) הדגים כי הטמעת תוכנית רב-ממדית (Multimodal Intervention) להיגיינת ידיים במוסדות סיעודיים – הכוללת בקרות תצפית, הדרכות פרונטליות, לומדות דיגיטליות, כרזות תזכורת ומשוב לצוות – העלתה באופן מובהק ומתמשך את שיעור ההיענות להיגיינת ידיים.",
+        researchTitle: "Increased hand hygiene compliance in nursing homes after a multimodal intervention: A cluster randomized controlled trial (HANDSOME) (Infect Control Hosp Epidemiol 2020 | PMID: 32748765)",
+        researchUrl: "https://pubmed.ncbi.nlm.nih.gov/32748765/",
+        pubmedQuery: "hand hygiene multimodal intervention nursing homes long-term care",
         sourceSiteContent: "מארז מניעת זיהומים + נוהל 1.10.5 ניקיון סביבתי וכלי בקרת מניעת זיהומים"
     }
 ];
+
+function escapeHtmlSafe(str) {
+    return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+async function fetchLivePubMedArticles(kbIndex) {
+    const item = agentWeeklyKnowledgeBase[kbIndex % agentWeeklyKnowledgeBase.length];
+    const container = document.getElementById('live-pubmed-results');
+    const btn = document.getElementById('btn-fetch-live-pubmed');
+    if (!item || !container) return;
+
+    const query = item.pubmedQuery || item.monthTopic;
+    const directSearchUrl = `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(query)}`;
+
+    container.style.display = 'block';
+    container.innerHTML = `<div style="font-size: 13.5px; color: var(--text-secondary); padding: 10px 0;">⏳ שולף מאמרים מאומתים בזמן אמת ממאגר PubMed (NCBI)...</div>`;
+    if (btn) btn.disabled = true;
+
+    try {
+        const searchResp = await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax=3&term=${encodeURIComponent(query)}`);
+        if (!searchResp.ok) throw new Error('PubMed search failed');
+        const searchData = await searchResp.json();
+        const idList = (searchData && searchData.esearchresult && searchData.esearchresult.idlist) ? searchData.esearchresult.idlist : [];
+
+        if (idList.length === 0) {
+            container.innerHTML = `<div style="font-size: 13.5px; color: var(--text-secondary);">לא נמצאו תוצאות נוספות כרגע. <a href="${directSearchUrl}" target="_blank" rel="noopener noreferrer" style="color: #6d28d9; font-weight: 600;">פתח חיפוש ישיר ב-PubMed ↗</a></div>`;
+            return;
+        }
+
+        const summaryResp = await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=${idList.join(',')}`);
+        if (!summaryResp.ok) throw new Error('PubMed summary failed');
+        const summaryData = await summaryResp.json();
+        const resultObj = (summaryData && summaryData.result) ? summaryData.result : {};
+
+        const articlesHtml = idList.map(pmid => {
+            const art = resultObj[pmid];
+            if (!art) return '';
+            const title = escapeHtmlSafe(art.title || 'מאמר מחקרי ב-PubMed');
+            const journal = escapeHtmlSafe(art.fulljournalname || art.source || 'PubMed');
+            const pubdate = escapeHtmlSafe(art.pubdate || '');
+            const url = `https://pubmed.ncbi.nlm.nih.gov/${encodeURIComponent(pmid)}/`;
+            return `
+                <div style="padding: 10px 12px; border: 1px solid var(--border-color); border-radius: 8px; background: var(--bg-color); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 220px; direction: ltr; text-align: left;">
+                        <div style="font-weight: 600; font-size: 13.5px; color: var(--text-primary); margin-bottom: 3px;">${title}</div>
+                        <div style="font-size: 12px; color: var(--text-secondary);">${journal}${pubdate ? ' • ' + pubdate : ''} • PMID: ${escapeHtmlSafe(pmid)}</div>
+                    </div>
+                    <a href="${url}" target="_blank" rel="noopener noreferrer" class="btn" style="background: #6d28d9; color: white; padding: 6px 12px; font-size: 12.5px; border-radius: 7px; text-decoration: none; white-space: nowrap; font-weight: 600;">
+                        פתח מאמר ↗
+                    </a>
+                </div>
+            `;
+        }).filter(Boolean).join('');
+
+        container.innerHTML = `
+            <div style="font-size: 13px; font-weight: 700; color: #6d28d9; margin-bottom: 8px;">🔬 מאמרים נוספים שנשלפו ישירות מ-PubMed בנושא זה:</div>
+            <div style="display: flex; flex-direction: column; gap: 8px;">${articlesHtml}</div>
+            <div style="margin-top: 8px; text-align: left;">
+                <a href="${directSearchUrl}" target="_blank" rel="noopener noreferrer" style="font-size: 12.5px; color: #6d28d9; font-weight: 600; text-decoration: none;">לכל התוצאות בנושא ב-PubMed ↗</a>
+            </div>
+        `;
+    } catch (err) {
+        console.warn('Live PubMed fetch failed:', err);
+        container.innerHTML = `
+            <div style="font-size: 13.5px; color: var(--text-secondary); padding: 6px 0;">
+                לא ניתן לשלוף תוצאות חיות כרגע מהדפדפן. ניתן לצפות במאמרים עדכניים ישירות בקישור:
+                <a href="${directSearchUrl}" target="_blank" rel="noopener noreferrer" style="color: #6d28d9; font-weight: 700; margin-right: 6px;">חיפוש מאמרים בנושא ב-PubMed ↗</a>
+            </div>
+        `;
+    } finally {
+        if (btn) btn.disabled = false;
+    }
+}
 
 function getAgentTipState() {
     let saved = localStorage.getItem('clinic_agent_tip_state_v2');
@@ -1792,12 +1876,18 @@ function renderTip() {
                     <p style="white-space: pre-wrap; line-height: 1.7; font-size: 15.5px; margin: 0 0 14px 0;">${selectedData.research}</p>
                     ${selectedData.researchUrl ? `
                     <div style="padding-top: 12px; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-                        <span style="font-size: 13.5px; color: var(--text-secondary); font-weight: 600;">📄 ${selectedData.researchTitle || 'קישור למאמר המלא'}</span>
-                        <a href="${selectedData.researchUrl}" target="_blank" rel="noopener noreferrer" class="btn" style="background: #8b5cf6; color: white; padding: 8px 16px; font-size: 13.5px; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; font-weight: 600;">
-                            <span>לקריאת המאמר המלא (PubMed)</span>
-                            <span>↗</span>
-                        </a>
+                        <span style="font-size: 13.5px; color: var(--text-secondary); font-weight: 600; direction: ltr; text-align: left;">📄 ${selectedData.researchTitle || 'קישור למאמר המלא'}</span>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            <a href="${selectedData.researchUrl}" target="_blank" rel="noopener noreferrer" class="btn" style="background: #8b5cf6; color: white; padding: 8px 16px; font-size: 13.5px; border-radius: 8px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; font-weight: 600;">
+                                <span>לקריאת המאמר המלא (PubMed)</span>
+                                <span>↗</span>
+                            </a>
+                            <button id="btn-fetch-live-pubmed" type="button" class="btn" onclick="fetchLivePubMedArticles(${state.index % agentWeeklyKnowledgeBase.length})" style="background: #f5f3ff; color: #6d28d9; border: 1px solid #c4b5fd; padding: 8px 14px; font-size: 13px; border-radius: 8px; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; cursor: pointer;">
+                                <span>🔎 מאמרים נוספים בנושא (PubMed)</span>
+                            </button>
+                        </div>
                     </div>
+                    <div id="live-pubmed-results" style="display: none; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border-color);"></div>
                     ` : ''}
                 </div>
             </div>
